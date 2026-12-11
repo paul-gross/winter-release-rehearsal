@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.0.4
+
+This release carries no user-visible change.
+
+### Installing
+
+See [Install](https://github.com/c5xlabs/winter#install), including the one step a browser-downloaded macOS archive
+needs before it runs.
+
+<details><summary>Commits</summary>
+
+<!-- dprint-ignore -->
+- `chore(release): package the dev-sample feature to prove smoke refuses it` (0e58e4c)
+
+</details>
+
 ## 0.0.2
 
 ### Added
