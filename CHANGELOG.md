@@ -24,6 +24,11 @@ needs before it runs.
 <details><summary>Commits</summary>
 
 <!-- dprint-ignore -->
+- `fix(winter-cli): keep docker pull progress out of the release smoke output` (44e8fea)
+- `fix(winter-cli): let the release formula check finish on the real runners` (6c1a65c)
+- `fix(winter-cli): make the release smoke script executable` (65bfd75)
+- `ci(winter-cli): run the check workflow on branches, not tags` (dd9a6a9)
+- `chore(release): v0.0.2-rc.1` (6bde936)
 - `chore(release): point the rehearsal at the fork` (ac8d0e6)
 - `test(winter-cli): let the packaged smoke tests follow the workspace version` (63a2a20)
 - `Merge pull request #58 from c5xlabs/release-automation-release-formula` (3b5a1aa)
