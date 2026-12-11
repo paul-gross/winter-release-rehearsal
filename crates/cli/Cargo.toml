@@ -19,6 +19,7 @@ winter-platform.workspace = true
 
 [package.metadata.dist]
 dist = true
+features = ["dev-sample"]
 
 [features]
 default = []
